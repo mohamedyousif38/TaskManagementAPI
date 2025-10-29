@@ -1,0 +1,36 @@
+﻿# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+
+# EF Core local DB
+*.db
+
+# Local appsettings (sensitive data)
+appsettings.json
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Publish output
+publish/
+
+# NuGet
+*.nupkg
+packages/
+d
+# npm / frontend
+node_modules/
+
+# Environment files
+*.env
